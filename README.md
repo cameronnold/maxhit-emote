@@ -1,2 +1,3 @@
-# Example
-An example greeter plugin
+# Max Hit Emoter
+
+Emotes when your character gets a max hit.
